@@ -1,0 +1,20 @@
+{
+  "name": "cua_core",
+  "package": "cua-core",
+  "version": "1.0.0",
+  "title": "مكتبة cua_core — مكتبة cua_core للغة APL للغة APL",
+  "description": "مكتبة cua_core للغة APL. كلمات عربية للغة APL تلف حزمة cua_core.",
+  "entry": "cua_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cua-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cua_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cua_core"
+}
